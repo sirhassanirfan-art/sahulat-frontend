@@ -1,13 +1,13 @@
 export const SERVICES = [
-  { key: "Home Services", label: "Home services", icon: "wrench", grad: "from-amber-400 to-orange-500", soft: "bg-amber-100 text-amber-800", blurb: "AC, plumbing, electrical and cleaning" },
-  { key: "Health", label: "Health", icon: "heart", grad: "from-rose-400 to-pink-600", soft: "bg-rose-100 text-rose-700", blurb: "Doctor and lab appointments" },
-  { key: "Bills", label: "Bills", icon: "bolt", grad: "from-sky-400 to-blue-600", soft: "bg-sky-100 text-sky-800", blurb: "Utility bills paid for you" },
-  { key: "Tutoring", label: "Tutoring", icon: "book", grad: "from-violet-400 to-indigo-600", soft: "bg-violet-100 text-violet-800", blurb: "Home tutors for every class" },
+  { key: "Home Services", label: "Home services", icon: "wrench", grad: "from-pink-500 to-rose-600", soft: "bg-pink-100 text-pink-800", blurb: "AC, plumbing, electrical and cleaning" },
+  { key: "Health", label: "Health", icon: "heart", grad: "from-fuchsia-500 to-pink-600", soft: "bg-fuchsia-100 text-fuchsia-800", blurb: "Doctor and lab appointments" },
+  { key: "Bills", label: "Bills", icon: "bolt", grad: "from-amber-400 to-orange-500", soft: "bg-amber-100 text-amber-800", blurb: "Utility bills paid for you" },
+  { key: "Tutoring", label: "Tutoring", icon: "book", grad: "from-purple-600 to-fuchsia-700", soft: "bg-purple-100 text-purple-800", blurb: "Home tutors for every class" },
 ];
 
 export const serviceFor = (key) =>
   SERVICES.find((s) => s.key === key) || {
-    key, label: key, icon: "sparkle", grad: "from-slate-400 to-slate-600", soft: "bg-slate-100 text-slate-700", blurb: "",
+    key, label: key, icon: "sparkle", grad: "from-slate-500 to-slate-700", soft: "bg-slate-100 text-slate-700", blurb: "",
   };
 
 export const AREAS = ["DHA", "Clifton", "Gulshan-e-Iqbal", "North Nazimabad", "Bahria Town"];
